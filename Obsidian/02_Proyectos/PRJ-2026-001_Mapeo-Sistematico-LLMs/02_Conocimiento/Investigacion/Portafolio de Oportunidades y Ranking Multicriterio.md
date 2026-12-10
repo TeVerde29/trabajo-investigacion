@@ -1,4 +1,8 @@
+<<<<<<< Updated upstream:Obsidian/02_Proyectos/PRJ-2026-001_Mapeo-Sistematico-LLMs/02_Conocimiento/Investigacion/Portafolio de Oportunidades y Ranking Multicriterio.md
 ﻿---
+=======
+---
+>>>>>>> Stashed changes:Obsidian/04_RESOURCES/Vacíos Científicos/Portafolio de Oportunidades y Ranking Multicriterio.md
 title: 06.3 - Portafolio de Oportunidades de Investigación y Ranking Multicriterio de Novedad
 aliases:
   - Portafolio de Oportunidades y Ranking Multicriterio
@@ -11,11 +15,18 @@ tags:
   - priorizacion
   - ranking
   - tesis
+<<<<<<< Updated upstream:Obsidian/02_Proyectos/PRJ-2026-001_Mapeo-Sistematico-LLMs/02_Conocimiento/Investigacion/Portafolio de Oportunidades y Ranking Multicriterio.md
 tipo: investigacion
 proyecto: "[[PRJ-2026-001_Mapeo-Sistematico-LLMs]]"
 area: Trabajo de Investigación
 estado: vigente
 prioridad: 2
+=======
+type: resource
+area: Trabajo de Investigación
+status: completed
+priority: high
+>>>>>>> Stashed changes:Obsidian/04_RESOURCES/Vacíos Científicos/Portafolio de Oportunidades y Ranking Multicriterio.md
 created: 2026-11-09
 updated: 2026-11-09
 author: Pedro Giovanni Ricra Figueroa
